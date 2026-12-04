@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carolina Vaj-Hoyos · Reproductive biotechnology</title>
-<meta name="description" content="Carolina Vaj-Hoyos, veterinarian and MSc student in Biosciences. In vitro maturation of canine oocytes and reproductive biotechnologies for wildlife conservation. IETS 2027 poster #282 and publications on biobanking in South America.">
-<meta property="og:title" content="Carolina Vaj-Hoyos">
-<meta property="og:description" content="Canine oocyte in vitro maturation · IETS 2027 poster #282">
-<meta property="og:image" content="https://caritovajh.github.io/img/mii-oocyte.jpg">
+<title>Laboratory process · Canine oocyte IVM</title>
+<meta name="description" content="Images of the laboratory process behind IETS 2027 poster #282: in vitro maturation of canine oocytes.">
+<meta property="og:title" content="Laboratory process · Canine oocyte IVM">
+<meta property="og:description" content="Images of the laboratory process behind IETS 2027 poster #282.">
+<meta property="og:image" content="https://caritovajh.github.io/mii-oocyte.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%2313294B'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%230B7A75' stroke-width='5'/%3E%3Ccircle cx='38' cy='27' r='4' fill='%23F3F6FA'/%3E%3C/svg%3E">
 <style>
   :root {
     --navy: #13294B;
     --teal: #0B7A75;
-    --teal-dark: #07524F;
     --panel: #F3F6FA;
     --border: #D3DDE8;
     --ink: #1C2533;
@@ -25,139 +24,64 @@
   body {
     margin: 0; background: var(--bg); color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 17px; line-height: 1.6;
+    font-size: 17px; line-height: 1.55;
   }
-  a { color: var(--teal); }
-  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
 
-  header.hero { background: var(--navy); color: #fff; padding: 56px 0 44px; border-bottom: 6px solid var(--teal); }
-  .hero .kicker { letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #9FC9C6; margin: 0 0 10px; }
-  .hero h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 0 0 14px; font-weight: 700; }
-  .hero p.role { margin: 0; color: #DCE6F2; font-size: 18px; }
-  .hero p.focus { margin: 18px 0 0; max-width: 640px; color: #DCE6F2; }
+  header { background: var(--navy); color: #fff; padding: 40px 0 32px; border-bottom: 6px solid var(--teal); }
+  header .kicker { letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #9FC9C6; margin: 0 0 8px; }
+  header h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 0; font-weight: 700; }
 
-  section { padding: 44px 0 8px; }
-  h2 { color: var(--navy); font-size: 14px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
-  h2::after { content: ""; flex: 1; height: 2px; background: var(--border); }
-
-  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 26px; }
-  .tag { display: inline-block; background: var(--teal); color: #fff; font-size: 13px; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
-  .card h3 { color: var(--navy); font-size: clamp(20px, 3.4vw, 26px); line-height: 1.25; margin: 0 0 12px; }
-  .authors { margin: 0 0 6px; color: var(--ink); }
-  .authors sup { font-size: 11px; }
-  .affil { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
-  .affil li { margin-bottom: 3px; }
-  .affil { padding-left: 0; list-style: none; }
-  .meta { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
-
-  .conclusion { margin-top: 18px; background: var(--navy); color: #fff; border-radius: 14px; padding: 24px 26px; }
-  .conclusion strong { display: block; letter-spacing: .14em; font-size: 13px; color: #9FC9C6; margin-bottom: 8px; }
-  .conclusion p { margin: 0; }
-
-  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  main { padding: 32px 0 48px; }
+  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
   figure { margin: 0; }
-  figure img { width: 100%; aspect-ratio: 5.4 / 4.15; object-fit: cover; border-radius: 12px; display: block; background: var(--panel); }
-  figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+  figure img, figure video { width: 100%; border-radius: 12px; display: block; background: var(--panel); }
+  figure img { aspect-ratio: 4 / 3; object-fit: cover; }
+  figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; line-height: 1.45; }
   figcaption b { color: var(--navy); }
-  .credit { font-size: 13px; color: var(--muted); margin-top: 12px; }
 
-  .pub { background: #fff; border: 1px solid var(--border); border-left: 5px solid var(--teal); border-radius: 14px; padding: 24px 26px; }
-  .pub h3 { font-size: clamp(19px, 3vw, 23px); line-height: 1.3; margin: 0 0 10px; }
-  .pub h3 a { color: var(--navy); text-decoration: none; }
-  .pub h3 a:hover { text-decoration: underline; }
-  .pub .journal { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
-  .pub .summary { margin: 0 0 12px; }
-  .pub .links { margin: 0; font-size: 15px; overflow-wrap: anywhere; }
-
-  .soon { color: var(--muted); }
-
-  footer { margin-top: 48px; padding: 24px 0 40px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
-
-  @media (max-width: 560px) {
+  @media (max-width: 600px) {
     body { font-size: 16px; }
-    header.hero { padding: 40px 0 32px; }
-    .card { padding: 20px; }
-    .gallery { grid-template-columns: 1fr; }
+    header { padding: 32px 0 26px; }
+    .gallery { grid-template-columns: 1fr; gap: 24px; }
   }
 </style>
 </head>
 <body>
 
-<header class="hero">
+<header>
   <div class="wrap">
-    <p class="kicker">Reproductive biotechnology · Conservation</p>
-    <h1>Carolina Vaj-Hoyos</h1>
-    <p class="role">Veterinarian and animal scientist (MVZ) · MSc student in Biosciences, Universidad EAFIT</p>
-    <p class="focus">I work on in vitro maturation of canine oocytes at the animal biotechnology laboratory of Universidad CES (Grupo INCA-CES), Colombia. My goal is to bring reproductive biotechnologies, cryopreservation and biobanking to the conservation of wildlife.</p>
+    <p class="kicker">IETS 2027 · Poster #282</p>
+    <h1>Laboratory process</h1>
   </div>
 </header>
 
 <main class="wrap">
-
-  <section id="iets-2027">
-    <h2>IETS 2027 poster</h2>
-    <div class="card">
-      <span class="tag">Poster #282 · Graduate Student Research Competition</span>
-      <h3>Nicotinamide mononucleotide improves canine oocyte maturation and cytoplasmic quality <i>in vitro</i></h3>
-      <p class="authors">C. Vaj-Hoyos<sup>1</sup>, F. Correa Monsalve<sup>1</sup>, D. Veraguas-Dávila<sup>2</sup>, I. Carvacho<sup>3</sup>, S. Vergara<sup>3</sup>, R. Urrego<sup>1</sup>, M. Duque Rodriguez<sup>1</sup></p>
-      <ul class="affil">
-        <li><sup>1</sup> Grupo INCA-CES, Facultad de Ciencias Agropecuarias y Naturales, Universidad CES, Medellín, Colombia.</li>
-        <li><sup>2</sup> Departamento de Ciencia Animal, Facultad de Ciencias Veterinarias y Pecuarias, Universidad de Chile, Santiago, Chile.</li>
-        <li><sup>3</sup> Laboratorio de Canales Iónicos y Reproducción, Departamento de Medicina Traslacional, Facultad de Medicina, Universidad Católica del Maule, Talca, Chile.</li>
-      </ul>
-      <p class="meta">53rd Annual Conference of the International Embryo Technology Society (IETS) · Porto, Portugal · January 2027</p>
-      <div class="conclusion">
-        <strong>CONCLUSION</strong>
-        <p>Collectively, NMN promoted nuclear maturation, reduced degeneration, and improved cytoplasmic features associated with developmental competence. These findings identify 200&nbsp;µM NMN supplementation as a promising refinement of canine IVM protocols and a step toward more effective germplasm banking for endangered wild canids.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="publications">
-    <h2>Publications</h2>
-    <article class="pub">
-      <span class="tag">Review · Open access · 2025</span>
-      <h3><a href="https://doi.org/10.3390/ani15223261">Advancing wildlife conservation through biobanking in South America</a></h3>
-      <p class="authors">Madelaire CB, Pereira AF, Sestelo AJ, Bom-Conselho AP, <b>Vaj C</b>, et al. (14 authors)</p>
-      <p class="journal"><i>Animals</i> 2025; 15(22): 3261</p>
-      <p class="summary">A review of the main challenges, opportunities and future perspectives of biobanking cells and tissues as a tool for wildlife conservation in South America.</p>
-      <p class="links"><a href="https://doi.org/10.3390/ani15223261">DOI: 10.3390/ani15223261</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41301969/">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12649330/">Full text (PMC)</a></p>
-    </article>
-  </section>
-
-  <section id="lab">
-    <h2>From the lab</h2>
-    <div class="gallery">
-      <figure>
-        <img src="img/ovaries.jpg" alt="Canine ovaries after ovariohysterectomy" style="object-position: 48% 60%;" loading="lazy">
-        <figcaption><b>A.</b> Canine ovaries after ovariohysterectomy.</figcaption>
-      </figure>
-      <figure>
-        <img src="img/cocs.jpg" alt="Canine cumulus–oocyte complexes" style="object-position: 47% 67%;" loading="lazy">
-        <figcaption><b>B.</b> Cumulus–oocyte complexes.</figcaption>
-      </figure>
-      <figure>
-        <img src="img/mii-oocyte.jpg" alt="Mature canine oocyte with the first polar body" loading="lazy">
-        <figcaption><b>C.</b> Mature canine oocyte (MII) with the first polar body.</figcaption>
-      </figure>
-      <figure>
-        <img src="img/hoechst.jpg" alt="Canine oocyte stained with Hoechst 33342" loading="lazy">
-        <figcaption><b>D.</b> Canine oocyte stained with Hoechst 33342.</figcaption>
-      </figure>
-    </div>
-    <p class="credit">All photographs: C. Vaj-Hoyos.</p>
-  </section>
-
-  <section id="next">
-    <h2>What comes next</h2>
-    <p class="soon">This page is growing. Next steps of this project and other work will be added here soon.</p>
-  </section>
-
+  <div class="gallery">
+    <figure>
+      <img src="ovaries.jpg" alt="Canine ovaries after ovariohysterectomy" style="object-position: 48% 60%;">
+      <figcaption><b>A.</b> Canine ovaries after ovariohysterectomy.</figcaption>
+    </figure>
+    <figure>
+      <img src="cocs.jpg" alt="Canine cumulus–oocyte complexes" style="object-position: 47% 67%;">
+      <figcaption><b>B.</b> Cumulus–oocyte complexes.</figcaption>
+    </figure>
+    <figure>
+      <img src="mii-oocyte.jpg" alt="Mature canine oocyte with the first polar body" loading="lazy">
+      <figcaption><b>C.</b> Mature canine oocyte (MII) with the first polar body.</figcaption>
+    </figure>
+    <figure>
+      <img src="hoechst.jpg" alt="Canine oocyte stained with Hoechst 33342" loading="lazy">
+      <figcaption><b>D.</b> Canine oocyte stained with Hoechst 33342.</figcaption>
+    </figure>
+    <!-- Videos: añadir aquí, por ejemplo
+    <figure>
+      <video src="video-1.mp4" controls playsinline preload="metadata"></video>
+      <figcaption><b>E.</b> ...</figcaption>
+    </figure>
+    -->
+  </div>
 </main>
-
-<footer>
-  <div class="wrap">© 2026 Carolina Vaj-Hoyos · Medellín, Colombia · Last updated December 2026</div>
-</footer>
 
 </body>
 </html>
